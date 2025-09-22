@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="portfolio-icon.png" type="image/x-icon">
+    <title>Smart Calculator — By Younes</title>
+  </head>
+  <body>
+    <div class="calculator" role="application" aria-label="Smart calculator">
+      <div class="left">
+        <div class="screen" id="screen">
+          <div class="expr" id="expression">0</div>
+          <div class="result" id="result">0</div>
+          <div class="kbd-hint">
+            Type with keyboard or click buttons.
+            <span id="mem-indicator"></span>
+          </div>
+        </div>
+
+        <div class="pad" id="pad">
+          <button class="key" data-insert="sin(" title="sin">sin</button>
+          <button class="key" data-insert="cos(" title="cos">cos</button>
+          <button class="key" data-insert="tan(" title="tan">tan</button>
+          <button class="key" data-insert="log(" title="log10">log</button>
+          <button class="key" data-insert="ln(" title="ln">ln</button>
+          <button class="key" data-insert="sqrt(" title="sqrt">√</button>
+
+          <button class="key" data-insert="7">7</button>
+          <button class="key" data-insert="8">8</button>
+          <button class="key" data-insert="9">9</button>
+          <button class="key" data-insert="(">(</button>
+          <button class="key" data-insert=")">)</button>
+          <button class="key" id="bksp">⌫</button>
+
+          <button class="key" data-insert="4">4</button>
+          <button class="key" data-insert="5">5</button>
+          <button class="key" data-insert="6">6</button>
+          <button class="key" data-insert="*">×</button>
+          <button class="key" data-insert="/">÷</button>
+          <button class="key op" data-insert="^">^</button>
+
+          <button class="key" data-insert="1">1</button>
+          <button class="key" data-insert="2">2</button>
+          <button class="key" data-insert="3">3</button>
+          <button class="key" data-insert="+">+</button>
+          <button class="key" data-insert="-">-</button>
+          <button class="key op" id="percent" data-insert="%">%</button>
+
+          <button class="key" data-insert="0">0</button>
+          <button class="key" data-insert=".">.</button>
+          <button class="key" id="ans" title="Use previous answer">Ans</button>
+          <button class="key equal" id="equals">=</button>
+          <button class="key" id="clear">AC</button>
+          <button class="key" data-insert="," title="argument separator">
+            ,
+          </button>
+        </div>
+
+        <div
+          style="
+            margin-top: 12px;
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            align-items: center;
+          "
+        >
+          <div class="mem">
+            <button class="btn-sm" id="m-plus">M+</button>
+            <button class="btn-sm" id="m-minus">M-</button>
+            <button class="btn-sm" id="m-r">MR</button>
+            <button class="btn-sm" id="m-c">MC</button>
+            <span id="mem-val" style="color: var(--muted)">Memory: 0</span>
+          </div>
+
+          <div style="margin-left: auto; display: flex; gap: 8px">
+            <button class="btn-sm" id="copy">Copy</button>
+            <button class="btn-sm btn-accent" id="toggle-theme">Theme</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="side">
+        <div class="history" id="history">
+          <h4>History</h4>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
